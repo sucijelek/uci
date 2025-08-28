@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Untuk suci gabut</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+  <!-- LOGIN / START -->
+  <div id="login-screen" class="screen">
+    <div class="card login-card">
+      <h2 class="title">Masukkan Nama & Tanggal Jadian</h2>
+      <input id="nameInput" type="text" placeholder="Nama" />
+      <input id="dateInput" type="date" />
+      <button id="startBtn" class="btn">KLIK SAYANG</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT (hidden until login) -->
+  <div id="main" class="screen hidden">
+    <!-- Welcome -->
+    <section id="welcome" class="centered">
+      <h1 id="welcomeText">Welcome uciku</h1>
+      <p class="sub">Klik tombol di bawah ini sayang untuk mulai permainan</p>
+      <button id="beginGames" class="btn">Mulai Game Random</button>
+    </section>
+
+    <!-- Game container -->
+    <section id="games" class="hidden">
+      <!-- 1. Quiz (3 soal) -->
+      <div id="quizSection" class="card game-card">
+        <h2 class="game-title">Quiz — 3 Soal</h2>
+        <div id="quizArea"></div>
+        <div class="controls">
+          <button id="quizNext" class="btn">Next</button>
+        </div>
+      </div>
+
+      <!-- 2. Tebak Gambar -->
+      <div id="imageSection" class="card game-card hidden">
+        <h2 class="game-title">Tebak Gambar "Clue S"</h2>
+        <div class="image-wrap">
+          <div id="imageCanvas" class="image-canvas"></div>
+        </div>
+        <input id="imageGuess" type="text" placeholder="Tebak (tulis kata, contoh: kucing)" />
+        <div class="controls">
+          <button id="imageCheck" class="btn">Coba</button>
+          <button id="imageNext" class="btn hidden">Lanjut</button>
+        </div>
+        <p id="imageFeedback" class="feedback"></p>
+      </div>
+
+      <!-- 3. Tebak tebakan lucu (minimal 5) -->
+      <div id="riddleSection" class="card game-card hidden">
+        <h2 class="game-title">Tebak-tebakan(5)</h2>
+        <div id="riddleArea"></div>
+        <div class="controls">
+          <button id="riddleNext" class="btn">Next</button>
+        </div>
+      </div>
+
+      <!-- Final -->
+      <div id="finalSection" class="card game-card hidden centered">
+        <h2 class="game-title">Selamat sayangkuuuu! 🎉</h2>
+        <p class="sub">Pintar banget si babi ini.</p>
+        <button id="showHearts" class="btn">Lia Kejutan capattttt!!!</button>
+      </div>
+    </section>
+  </div>
+<!-- Pesan akhir -->
+ 
+  <!-- floating hearts container -->
+  <div id="hearts" class="hearts hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
